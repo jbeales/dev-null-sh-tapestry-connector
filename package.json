@@ -1,6 +1,7 @@
 {
 	"name": "dev-null-sh-tapestry-connector",
 	"description": "A Tapestry connector for dev-null.sh",
+	"license": "MIT",
 	"private": true,
 	"type": "module",
 	"scripts": {

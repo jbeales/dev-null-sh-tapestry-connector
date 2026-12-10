@@ -79,3 +79,7 @@ The signing is tested against RFC 8032's vectors, Node's own Ed25519 and `ssh-ke
 
 The API is described at <https://egpl.dev/dev-null-tui/openapi/>, and what it checks of a signature in
 dev-null.sh's [`SignedRequests`](https://github.com/dev-null-sh/dev-null.sh/blob/production/app/Services/SignedRequests.php).
+
+## License
+
+[MIT](LICENSE)
