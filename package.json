@@ -1,0 +1,14 @@
+{
+	"name": "dev-null-sh-tapestry-connector",
+	"description": "A Tapestry connector for dev-null.sh",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"test": "node --test \"test/*.test.mjs\"",
+		"login": "node tools/login.mjs",
+		"preview": "node tools/preview.mjs"
+	},
+	"engines": {
+		"node": ">=21"
+	}
+}

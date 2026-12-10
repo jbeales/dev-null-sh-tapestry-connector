@@ -1,0 +1,14 @@
+{
+	"id": "com.johnbeales.dev-null",
+	"display_name": "/dev/null",
+	"service_name": "/dev/null",
+	"site": "https://dev-null.sh",
+	"icon": "https://dev-null.sh/apple-touch-icon.png",
+	"default_color": "blue",
+	"item_style": "post",
+	"provides_attachments": true,
+	"needs_verification": true,
+	"refresh_status_code": 0,
+	"minimum_app_version": "2.1",
+	"version": 1
+}

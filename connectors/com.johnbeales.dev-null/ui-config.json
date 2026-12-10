@@ -1,0 +1,19 @@
+{
+	"inputs": [
+		{
+			"name": "approvalLink",
+			"type": "text",
+			"prompt": "Approval Link",
+			"value": "none",
+			"placeholder": "Type none, or paste the address",
+			"verify": true
+		},
+		{
+			"name": "log",
+			"type": "choices",
+			"prompt": "Log",
+			"value": "Following",
+			"choices": "Following, Latest, Trending"
+		}
+	]
+}

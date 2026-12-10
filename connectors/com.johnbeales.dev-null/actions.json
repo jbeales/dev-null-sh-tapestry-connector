@@ -1,0 +1,66 @@
+{
+	"items": [
+		{
+			"id": "reply",
+			"label": "Reply",
+			"icon": "arrow.turn.up.left",
+			"role": "compose",
+			"semantic": "reply"
+		},
+		{
+			"id": "quote",
+			"label": "Quote",
+			"icon": "quote.bubble",
+			"role": "compose",
+			"semantic": "quote"
+		},
+		{
+			"id": "star",
+			"label": "Star",
+			"icon": "tapestry.star",
+			"semantic": "favorite"
+		},
+		{
+			"id": "unstar",
+			"label": "Remove Star",
+			"icon": "tapestry.star.fill",
+			"semantic": "favorite"
+		},
+		{
+			"id": "thread",
+			"label": "Thread",
+			"icon": "bubble.left.and.bubble.right",
+			"role": "context"
+		},
+		{
+			"id": "vote",
+			"label": "Vote"
+		},
+		{
+			"id": "delete",
+			"label": "Delete Commit",
+			"icon": "trash",
+			"destructive": true
+		},
+		{
+			"id": "refresh",
+			"label": "Refresh",
+			"role": "refresh"
+		}
+	],
+	"drafts": [
+		{
+			"id": "send",
+			"label": "Commit",
+			"icon": "paperplane"
+		}
+	],
+	"feeds": [
+		{
+			"id": "newCommit",
+			"label": "New Commit",
+			"icon": "square.and.pencil",
+			"role": "compose"
+		}
+	]
+}
